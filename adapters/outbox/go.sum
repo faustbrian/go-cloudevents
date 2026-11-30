@@ -8,10 +8,10 @@ github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/eapache/go-resiliency v1.7.0 h1:n3NRTnBn5N0Cbi/IeOHuQn9s2UwVUH7Ga0ZWcP+9JTA=
 github.com/eapache/go-resiliency v1.7.0/go.mod h1:5yPzW0MIvSe0JDsv0v+DvcjEv2FyD6iZYSs1ZI+iQho=
-github.com/faustbrian/go-cloudevents v1.1.0 h1:YJUxH5XkWMCzhSY5QD9a8HSiLGf2TP+g7s8PZElLw+8=
-github.com/faustbrian/go-cloudevents v1.1.0/go.mod h1:icPshOQcLVwjqQoaAlDDQFotOPTEm2dlS8cFWuQ4OVM=
-github.com/faustbrian/go-transactional-outbox/v2 v2.0.0 h1:Iz+ILBp6DvVwF2gu68LRJoJhfwfIv/h0w+JWsEMN99E=
-github.com/faustbrian/go-transactional-outbox/v2 v2.0.0/go.mod h1:k54vJO0qAqs/nzIk9tmoWgFRsQkEJ1CvfhH8t1NLaFg=
+github.com/faustbrian/go-cloudevents v1.1.4 h1:l74UQNrZ4ODh25yhn41ufDeNfdug8NERe7Or3LyR2LQ=
+github.com/faustbrian/go-cloudevents v1.1.4/go.mod h1:5BmYlsP+lZVjKgsorB1aAW4XmgoiKu4ay3CYAZhxjIA=
+github.com/faustbrian/go-transactional-outbox/v2 v2.1.1 h1:6Pg0cmsagJ15OGExHBLwb6WNGyn5sr2GjxXYxEVBTOI=
+github.com/faustbrian/go-transactional-outbox/v2 v2.1.1/go.mod h1:0NjwGzOOtvmLkufhkQK1HHhz+Tbi1WQ/1c9TTGqEaiI=
 github.com/hashicorp/go-uuid v1.0.3 h1:2gKiV6YVmrJ1i2CKKa9obLvRieoRGviZFL26PcT/Co8=
 github.com/hashicorp/go-uuid v1.0.3/go.mod h1:6SBZvOh/SIDV7/2o3Jml5SYk/TvGqwFJ/bN7x4byOro=
 github.com/jcmturner/aescts/v2 v2.0.0 h1:9YKLH6ey7H4eDBXW8khjYslgyqG2xZikXP0EQFKrle8=

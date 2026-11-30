@@ -3,14 +3,7 @@ module github.com/faustbrian/go-cloudevents/adapters/event-sourcing/v2
 go 1.27.0
 
 require (
-	github.com/faustbrian/go-cloudevents v1.1.1
-	github.com/faustbrian/go-event-sourcing/v2 v2.0.0
-	github.com/faustbrian/go-tenancy/v2 v2.0.1
-)
-
-require (
-	github.com/klauspost/compress v1.20.2 // indirect
-	golang.org/x/crypto v0.59.0 // indirect
-	golang.org/x/net v0.62.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	github.com/faustbrian/go-cloudevents v1.1.4
+	github.com/faustbrian/go-event-sourcing/v2 v2.0.2
+	github.com/faustbrian/go-tenancy/v2 v2.0.3
 )
