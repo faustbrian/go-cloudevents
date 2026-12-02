@@ -3,14 +3,6 @@
 All notable changes follow Keep a Changelog. This module uses semantic
 versioning.
 
-## Unreleased
-
-### Changed
-
-- List every enum value explicitly in the attribute, data, content-mode and
-  `reflect.Kind` switches for the Golib lint floor. Validation, conversion
-  and encoding results are unchanged.
-
 ## 1.1.4 - 2026-11-26
 
 ### Security
@@ -105,6 +97,10 @@ and prior release notes are retained.
 ## Unreleased
 
 ### Changed
+
+- List every enum value explicitly in the attribute, data, content-mode and
+  `reflect.Kind` switches for the Golib lint floor. Validation, conversion
+  and encoding results are unchanged.
 
 - Select the patched documentation spelling parser in the repository lock
   and immutable shared CI tooling. Build the exact tooling source with public
