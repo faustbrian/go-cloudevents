@@ -5,6 +5,12 @@ versioning.
 
 ## Unreleased
 
+### Changed
+
+- List every enum value explicitly in the attribute, data, content-mode and
+  `reflect.Kind` switches for the Golib lint floor. Validation, conversion
+  and encoding results are unchanged.
+
 ## 1.1.4 - 2026-11-26
 
 ### Security

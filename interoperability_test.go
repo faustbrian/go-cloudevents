@@ -232,7 +232,7 @@ func TestOfficialGoSDKHTTPInteroperabilityInBothDirections(t *testing.T) {
 		t.Run(contentModeName(mode), func(t *testing.T) {
 			t.Parallel()
 			sdkEvent := newOfficialSDKEvent(t, "sdk-http", "com.example.sdk.http", "sdk")
-			request := httptest.NewRequest("POST", "https://example.test/events", nil)
+			request := httptest.NewRequestWithContext(t.Context(), "POST", "https://example.test/events", nil)
 			ctx := sdkbinding.WithForceBinary(context.Background())
 			if mode == StructuredMode {
 				ctx = sdkbinding.WithForceStructured(context.Background())

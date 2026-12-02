@@ -53,7 +53,7 @@ func TestValidateSchemaIsExplicitAndOwnsValidatorInput(t *testing.T) {
 		t.Fatalf("validator call = %#v", validator)
 	}
 	validator.data[0] = 'X'
-	if event.Data().Bytes()[0] == 'X' {
+	if eventData := event.Data().Bytes(); len(eventData) == 0 || eventData[0] == 'X' {
 		t.Fatal("validator data aliases event data")
 	}
 

@@ -172,6 +172,8 @@ func (e Event) Validate() error {
 				return ErrInvalidEvent
 			}
 		case DataBinary:
+		case DataAbsent:
+			fallthrough
 		default:
 			return ErrInvalidEvent
 		}

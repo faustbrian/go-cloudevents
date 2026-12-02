@@ -204,7 +204,7 @@ func TestJSONSchemaValidatorPreservesV3BoundsAndPrivatePayloadDiagnostics(t *tes
 	}
 	const privatePayload = `{"private-customer-token":1,"private-customer-token":2}`
 	err := validator.Validate(context.Background(), "schema", "application/json", []byte(privatePayload))
-	if !errors.Is(err, cloudregistry.ErrSchemaViolation) || !errors.Is(err, registryjsonschema.ErrPayloadInvalid) {
+	if err == nil || !errors.Is(err, cloudregistry.ErrSchemaViolation) || !errors.Is(err, registryjsonschema.ErrPayloadInvalid) {
 		t.Fatal("invalid payload lost CloudEvents or registry classifications")
 	}
 	if strings.Contains(err.Error(), "private-customer-token") {

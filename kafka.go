@@ -81,6 +81,8 @@ func EncodeKafkaWithReport(event Event, mode ContentMode, key []byte) (KafkaReco
 			Key: cloneBytesPreservingNil(key), Value: value,
 			Headers: []KafkaHeader{{Key: "content-type", Value: []byte(JSONMediaType)}},
 		}, report, nil
+	case BatchMode:
+		fallthrough
 	default:
 		return KafkaRecord{}, ConversionReport{}, ErrUnsupportedMode
 	}

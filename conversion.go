@@ -57,6 +57,8 @@ func jsonConversionReport(event Event) ConversionReport {
 	for name, attribute := range event.extensions {
 		switch attribute.kind {
 		case AttributeString, AttributeBoolean, AttributeInteger:
+		case AttributeBinary, AttributeURI, AttributeURIReference, AttributeTimestamp:
+			fallthrough
 		default:
 			report.Losses = append(report.Losses, ConversionLoss{
 				Field: "extensions." + name, Reason: "abstract extension type normalizes to a JSON string",
@@ -97,6 +99,8 @@ func implicitDataContentType(kind DataKind) string {
 		return "application/json"
 	case DataText:
 		return "text/plain"
+	case DataAbsent, DataBinary:
+		fallthrough
 	default:
 		return "application/octet-stream"
 	}
@@ -108,6 +112,8 @@ func dataKindMatchesContentType(kind DataKind, contentType string) bool {
 		return isJSONMediaType(contentType)
 	case DataText:
 		return isTextMediaType(contentType)
+	case DataAbsent, DataBinary:
+		fallthrough
 	default:
 		if isJSONMediaType(contentType) {
 			return false
