@@ -75,7 +75,7 @@ func TestNewEventOwnsInputsAndPreservesContext(t *testing.T) {
 	}
 
 	gotData := event.Data().Bytes()
-	if !bytes.Equal(gotData, []byte(`{"order":"A-123"}`)) {
+	if len(gotData) == 0 || !bytes.Equal(gotData, []byte(`{"order":"A-123"}`)) {
 		t.Fatalf("data = %q", gotData)
 	}
 	gotData[0] = 'X'
@@ -201,6 +201,9 @@ func TestAttributeTypesEnforceCloudEventsTypeSystem(t *testing.T) {
 		t.Fatalf("binary attribute = kind %v, string %q, bytes %v", binary.Kind(), binary.String(), binary.Bytes())
 	}
 	returned := binary.Bytes()
+	if len(returned) == 0 {
+		t.Fatal("binary attribute returned no bytes")
+	}
 	returned[0] = 0xff
 	if bytes.Equal(returned, binary.Bytes()) {
 		t.Fatal("binary attribute aliases returned bytes")

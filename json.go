@@ -95,6 +95,8 @@ func encodeJSON(event Event) ([]byte, error) {
 		case DataBinary:
 			encoded, _ := json.Marshal(newBinaryString(event.data.bytes))
 			members = append(members, jsonMember{name: "data_base64", value: encoded})
+		case DataAbsent:
+			// Other values need no handling here.
 		}
 	}
 

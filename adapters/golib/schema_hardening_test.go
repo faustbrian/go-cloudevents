@@ -205,7 +205,7 @@ func TestRegistryJSONSchemaValidatorBoundsResolutionAndPreservesParentCancellati
 			if !errors.Is(err, test.want) {
 				t.Fatalf("validation error = %v, want %v", err, test.want)
 			}
-			if test.want == context.DeadlineExceeded {
+			if errors.Is(test.want, context.DeadlineExceeded) {
 				seen := <-deadlineSeen
 				if seen <= 0 || seen > test.timeout {
 					t.Fatalf("derived deadline remaining = %s, want within (0, %s]", seen, test.timeout)

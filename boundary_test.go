@@ -21,6 +21,7 @@ func TestEventValidationRejectsCorruptedInternalDataStates(t *testing.T) {
 		{name: "invalid JSON", data: Data{kind: DataJSON, present: true, bytes: []byte("{")}},
 		{name: "invalid text", data: Data{kind: DataText, present: true, bytes: []byte{0xff}}},
 		{name: "unknown kind", data: Data{kind: 255, present: true}},
+		{name: "present absent kind", data: Data{kind: DataAbsent, present: true}},
 	}
 	for _, test := range tests {
 		t.Run(test.name, func(t *testing.T) {

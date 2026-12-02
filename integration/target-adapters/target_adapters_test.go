@@ -24,10 +24,10 @@ func TestTargetAdaptersExposeIndependentIntegrationBoundaries(t *testing.T) {
 	var _ cloudevents.SchemaValidator = cloudjsonschema.Validator{}
 	var _ cloudevents.SchemaValidator = cloudregistry.JSONSchemaValidator{}
 
-	if cloudaudit.ErrInvalidInput != cloudcorrelation.ErrInvalidInput ||
-		cloudcorrelation.ErrInvalidInput != cloudevents.ErrInvalidAdapterInput ||
-		cloudtenancy.ErrUntrustedMetadata != cloudevents.ErrUntrustedMetadata ||
-		cloudkafka.ErrMetadataCollision != cloudevents.ErrMetadataCollision {
+	if cloudaudit.ErrInvalidInput != cloudcorrelation.ErrInvalidInput || //nolint:errorlint // the adapters must re-export the identical error values
+		cloudcorrelation.ErrInvalidInput != cloudevents.ErrInvalidAdapterInput || //nolint:errorlint // the adapters must re-export the identical error values
+		cloudtenancy.ErrUntrustedMetadata != cloudevents.ErrUntrustedMetadata || //nolint:errorlint // the adapters must re-export the identical error values
+		cloudkafka.ErrMetadataCollision != cloudevents.ErrMetadataCollision { //nolint:errorlint // the adapters must re-export the identical error values
 		t.Fatal("target adapters do not share the canonical CloudEvents adapter errors")
 	}
 
