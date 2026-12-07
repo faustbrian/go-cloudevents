@@ -10,8 +10,8 @@ github.com/eapache/go-resiliency v1.7.0 h1:n3NRTnBn5N0Cbi/IeOHuQn9s2UwVUH7Ga0ZWc
 github.com/eapache/go-resiliency v1.7.0/go.mod h1:5yPzW0MIvSe0JDsv0v+DvcjEv2FyD6iZYSs1ZI+iQho=
 github.com/faustbrian/go-cloudevents v1.1.4 h1:l74UQNrZ4ODh25yhn41ufDeNfdug8NERe7Or3LyR2LQ=
 github.com/faustbrian/go-cloudevents v1.1.4/go.mod h1:5BmYlsP+lZVjKgsorB1aAW4XmgoiKu4ay3CYAZhxjIA=
-github.com/faustbrian/go-transactional-outbox/v2 v2.1.1 h1:6Pg0cmsagJ15OGExHBLwb6WNGyn5sr2GjxXYxEVBTOI=
-github.com/faustbrian/go-transactional-outbox/v2 v2.1.1/go.mod h1:0NjwGzOOtvmLkufhkQK1HHhz+Tbi1WQ/1c9TTGqEaiI=
+github.com/faustbrian/go-transactional-outbox/v2 v2.1.2 h1:ecjTfVcmgxHzprVtqik4nIXZ2pNQgtYqnk2RxdPzIEU=
+github.com/faustbrian/go-transactional-outbox/v2 v2.1.2/go.mod h1:0NjwGzOOtvmLkufhkQK1HHhz+Tbi1WQ/1c9TTGqEaiI=
 github.com/hashicorp/go-uuid v1.0.3 h1:2gKiV6YVmrJ1i2CKKa9obLvRieoRGviZFL26PcT/Co8=
 github.com/hashicorp/go-uuid v1.0.3/go.mod h1:6SBZvOh/SIDV7/2o3Jml5SYk/TvGqwFJ/bN7x4byOro=
 github.com/jcmturner/aescts/v2 v2.0.0 h1:9YKLH6ey7H4eDBXW8khjYslgyqG2xZikXP0EQFKrle8=
