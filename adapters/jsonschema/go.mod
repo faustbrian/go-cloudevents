@@ -9,6 +9,6 @@ require (
 
 require (
 	github.com/dlclark/regexp2/v2 v2.14.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 )
