@@ -1,4 +1,12 @@
 {
   "schema_version": 2,
-  "entries": []
+  "entries": [
+    {
+      "rule_id": "context/no-background",
+      "path": "telemetry.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "15ae2a9e1d042a01828e4aa321d2eab6ffa4e522d5a3fb79cd9b53511d7feaaf",
+      "count": 1
+    }
+  ]
 }
