@@ -3,6 +3,18 @@
 All notable changes follow Keep a Changelog. This module uses semantic
 versioning.
 
+## Unreleased
+
+### Changed
+
+- Run CI with this repository's own `scripts/check.sh` and standard tools
+  pinned in `tools/go.mod`: `go vet`, race-enabled tests, glippy, govulncheck,
+  gosec, gitleaks and apidiff for every module, plus the existing conformance
+  and interoperability checks. The repository no longer depends on
+  go-library-tools; `.golib.yaml`, `modules.json`, `packages.json`, the
+  Makefiles, the cspell setup, the API text baselines and the `.verification`
+  evidence are removed.
+
 ## 1.1.4 - 2026-11-26
 
 ### Security

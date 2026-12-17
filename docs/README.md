@@ -1,6 +1,6 @@
 # Documentation
 
-[Repository entry](../README.md) · [Versioned ecosystem](https://github.com/faustbrian/go-library-tools/blob/v2.1.3/docs/ecosystem/README.md)
+[Repository entry](../README.md)
 
 ## Concepts and design
 
@@ -53,7 +53,6 @@
 - [Package map](package-map.md) — `docs/package-map.md`
 - [Normative source provenance](provenance.md) — `docs/provenance.md`
 - [Security, privacy, and observability review](security-review.md) — `docs/security-review.md`
-- [Source documentation audit](source-documentation-audit.md) — `docs/source-documentation-audit.md`
 - [CloudEvents specification decisions](specification-decisions.md) — `docs/specification-decisions.md`
 - [Specification matrix](specification-matrix.md) — `docs/specification-matrix.md`
 - [CloudEvents family threat model](threat-model.md) — `docs/threat-model.md`

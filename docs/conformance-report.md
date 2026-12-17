@@ -37,7 +37,7 @@ interpretations and accepted errata are governed by the
 
 `TestPinnedOfficialConformanceFixtures` verifies the exact vendored fixture
 digests before the transcribed mappings are exercised.
-`make -f verification/package.mk conformance` first
+CI's conformance step first
 runs `scripts/check-specification-evidence.sh`, which validates the manifest and
 all local fixture and lockfile digests, and then runs the mapped Go scenarios.
 

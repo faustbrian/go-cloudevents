@@ -55,11 +55,8 @@ major or change unrelated transport or telemetry contracts.
 
 Source remains in `adapters/golib/` on main, with independent tag
 `adapters/golib/v4.0.0`. No root-module release or version-specific source
-directory is required. `api/v1.1.1.txt` preserves the exact released facade API
-from commit `5559c521abeb0ac979a06a9405185b8486033c88`;
-`api/baseline.txt` preserves the released facade-v2 API and
-`api/v3-baseline.txt` preserves the released v3 API;
-`api/v4-baseline.txt` describes the new current major. Prefer importing only the
+directory is required. CI compares the current major's exported API against
+each pull request's base. Prefer importing only the
 target-oriented adapters your application needs.
 
 ## Quick start
@@ -113,12 +110,6 @@ registry credentials and availability policy, Kafka brokers, topics, retry and
 dead-letter policy, acknowledgements, correlation and telemetry, and the
 runtime lifecycle. Optional provider and telemetry adapters remain application
 choices.
-
-For shared package families, selection guidance, construction, ownership, and
-lifecycle vocabulary, see the versioned [Golib ecosystem
-index](https://github.com/faustbrian/go-library-tools/blob/v1.4.0/docs/ecosystem/README.md)
-and its [protocols-and-descriptions package
-guidance](https://github.com/faustbrian/go-library-tools/blob/v1.4.0/docs/ecosystem/design-language.md#package-families-and-selection).
 
 ## Guarantees and limitations
 
