@@ -26,9 +26,9 @@ The adapter adds no persistence, implicit I/O or workflow orchestration.
 
 Source stays in `adapters/workflow/` on main; its independent release tag is
 `adapters/workflow/v2.0.0`. No root-module release or version-specific source
-directory is required. `api/v1.0.1.txt` preserves the exact released v1 API from
-commit `5559c521abeb0ac979a06a9405185b8486033c88`; `api/baseline.txt` describes
-the current major, not compatibility between different module identities.
+directory is required. CI compares the current major's exported API against
+each pull request's base, not compatibility between different module
+identities.
 
 Published adapter v1 remains available. The non-releasable
 `integration/target-adapters` composition now explicitly consumes this public v2

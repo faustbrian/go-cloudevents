@@ -21,8 +21,8 @@ trust, ownership and loss reports are unchanged. Published adapter v1 keeps
 its original Tenancy validation dependency and error identities.
 
 Source stays in `adapters/queue/` on main; no version-specific directory or
-root-module major is introduced. `api/baseline.txt` preserves v1;
-`api/v2-baseline.txt` describes the new major. Released facade v1 and v2 keep
+root-module major is introduced. CI compares the current major's exported API
+against each pull request's base. Released facade v1 and v2 keep
 their original contracts; facade-v3 source and target integration now consume
 this public v2 adapter.
 

@@ -33,10 +33,8 @@ original core-v1 and adapter-v1 types. Facade-v3 source and the non-releasable
 `integration/target-adapters` composition now consume this public v2 adapter
 and core-v2 types explicitly.
 
-`api/v1.0.1.txt` preserves the exact released API from commit
-`5559c521abeb0ac979a06a9405185b8486033c88`; `api/baseline.txt` retains the earlier
-snapshot, and `api/v2-baseline.txt` describes the current major, not
-compatibility between distinct Go module identities.
+CI compares the current major's exported API against each pull request's base,
+not compatibility between distinct Go module identities.
 
 See the [API reference](https://pkg.go.dev/github.com/faustbrian/go-cloudevents/adapters/event-sourcing/v2),
 [parent documentation](https://github.com/faustbrian/go-cloudevents/blob/main/docs/README.md),

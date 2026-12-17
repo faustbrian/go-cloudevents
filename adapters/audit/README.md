@@ -23,8 +23,8 @@ retain their existing contracts. Published adapter v1 remains independently
 available with its original tenant types and dependencies.
 
 Source stays in `adapters/audit/` on main; no root-module major or
-version-specific directory is introduced. `api/baseline.txt` preserves v1;
-`api/v2-baseline.txt` describes the new major. Released facade v1 and v2 keep
+version-specific directory is introduced. CI compares the current major's
+exported API against each pull request's base. Released facade v1 and v2 keep
 their original contracts; facade-v3 source and target integration now consume
 this public v2 adapter.
 

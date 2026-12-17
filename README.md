@@ -2,9 +2,6 @@
 
 [![CI](https://github.com/faustbrian/go-cloudevents/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/faustbrian/go-cloudevents/actions/workflows/ci.yml)
 [![CodeQL](https://img.shields.io/badge/CodeQL-required-blue)](https://github.com/faustbrian/go-cloudevents/actions/workflows/ci.yml)
-[![Coverage](https://img.shields.io/badge/coverage-risk_selected-blue)](CONTRIBUTING.md#verification)
-[![Mutation](https://img.shields.io/badge/mutation-optional_local%2Fselected_scheduled-blue)](CONTRIBUTING.md#verification)
-[![Documentation](https://img.shields.io/badge/docs-checked_in_CI-blue)](docs/)
 [![Go Reference](https://pkg.go.dev/badge/github.com/faustbrian/go-cloudevents.svg)](https://pkg.go.dev/github.com/faustbrian/go-cloudevents)
 [![Release](https://img.shields.io/github/v/release/faustbrian/go-cloudevents?sort=semver)](https://github.com/faustbrian/go-cloudevents/releases)
 [![Go](https://img.shields.io/badge/go-1.27.0-00ADD8?logo=go)](https://go.dev/)
@@ -154,29 +151,15 @@ and [changelog](CHANGELOG.md). Interoperability evidence covers the official Go
 SDK and the independent JavaScript SDK; importing the package never invokes
 either SDK or a runtime outside Go.
 
-For shared package families, selection guidance, construction, ownership, and
-lifecycle vocabulary, see the versioned [Golib ecosystem
-index](https://github.com/faustbrian/go-library-tools/blob/v2.1.3/docs/ecosystem/README.md)
-and its [protocols-and-descriptions package
-guidance](https://github.com/faustbrian/go-library-tools/blob/v2.1.3/docs/ecosystem/design-language.md#package-families-and-selection).
-
 ## Documentation
 
 Start with the [documentation index](docs/README.md) for specification,
 conversion, interoperability, security, and benchmark guidance.
 
 For development, use Go 1.27.2 and `GOWORK=off go test ./...` in the affected
-module. `make check` and `make ci` use the verified public tooling release for
-bounded checks across the catalog, including deterministic fuzz seeds/corpus.
-Active fuzzing is explicit or selected for changed-source CI; `make check-full`
-retains full campaigns and online pinned-source conformance. See
-[contributing](CONTRIBUTING.md#verification) for standalone commands.
+module. Run `scripts/check.sh` for the same checks CI runs across every module.
+See [contributing](CONTRIBUTING.md#verification) for standalone commands.
 
 ## Documentation navigation
 
 [Complete documentation map](docs/README.md#complete-documentation-map) · [Current source package map](docs/package-map.md)
-
-Use the [versioned ecosystem entry](https://github.com/faustbrian/go-library-tools/blob/v2.1.3/docs/ecosystem/README.md) for package
-selection. The [frozen compatibility cohort](https://github.com/faustbrian/go-library-tools/blob/v1.8.4/docs/ecosystem/compatibility-sets.md)
-is separate from current package releases and unpublished source changes.
-Adopting them does not silently update that cohort.
